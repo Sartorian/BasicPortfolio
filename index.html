@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Basic Portfolio Website">
+    <meta name="keywords" content="Portfolio, HTML, CSS, JavaScript">
+    <meta name="author" content="Connor Chisholm">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Connor Chisholm - Portfolio</title>
+
+    <!-- TODO: CSS -->
+    <!-- TODO: JS -->
+</head>
+<body>
+<header>
+    <nav id="top"> <!-- ARIA role not necessary when using the semantic 'nav' element. -->
+        <ul>
+            <li><a href="#top">Portfolio Home</a></li>
+            <li><a href="#about-me">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <h1>Connor Chisholm</h1>
+    <!-- TODO: Carousel -->
+    <section id="about-me">
+        <!-- TODO: Photo? -->
+        <p>I'm a Canadian freelancer, primarily focusing on backend development. Most of my professional work has relied
+            on Django, but my personal projects have me playing around with Angular, C#, Go, and more.</p>
+    </section>
+    <section aria-labelledby="projects">
+        <h2 id="projects">Projects</h2>
+        <article aria-labelledby="project-1">
+            <h3 id="project-1">This Website</h3>
+            <p>This simplified portfolio was built with pure HTML, <s>CSS</s>, and <s>JavaScript</s>,
+                without the use of any libraries or frameworks.</p>
+            <h4 id="project-1-tags">Tags:</h4>
+            <ul aria-labelledby="project-1-tags">
+                <li>Frontend</li>
+                <li>Vanilla JS</li>
+            </ul>
+        </article>
+    </section>
+    <section aria-labelledby="skills">
+        <h2 id="skills">Skills</h2>
+        <ul>
+            <li>Python</li>
+            <li>Django</li>
+            <li>JavaScript</li>
+            <li>TypeScript</li>
+            <li>Angular</li>
+            <li>Go</li>
+            <li>C#</li>
+            <li>C++</li>
+        </ul>
+    </section>
+    <form aria-labelledby="contact" action="">
+        <fieldset>
+            <legend id="contact">Contact Me</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Full Name"><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="example@placeholder.com"><br>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit phone number">
+            <label for="ext">Ext:</label>
+            <input type="tel" id="ext" name="ext" placeholder="Optional"><br>
+            <input type="submit" value="Submit">
+        </fieldset>
+    </form>
+</main>
+<footer>
+    v0.0.1<br>
+    &copy;2026, Connor Chisholm
+</footer>
+</body>
+</html>
